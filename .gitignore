@@ -1,0 +1,11 @@
+/.bundle
+/log/*
+/tmp/*
+
+/tmp/pids/*
+
+.env.development
+.byebug_history
+
+/config/master.key
+/vendor
